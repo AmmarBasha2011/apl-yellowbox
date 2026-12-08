@@ -1,0 +1,20 @@
+{
+  "name": "yellowbox",
+  "package": "yellowbox",
+  "version": "1.0.0",
+  "title": "مكتبة yellowbox — مكتبة yellowbox للغة APL للغة APL",
+  "description": "مكتبة yellowbox للغة APL. كلمات عربية للغة APL تلف حزمة yellowbox.",
+  "entry": "yellowbox_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "yellowbox"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "yellowbox"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-yellowbox"
+}
