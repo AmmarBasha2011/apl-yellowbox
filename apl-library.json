@@ -3,7 +3,7 @@
  "package": "yellowbox",
  "version": "1.0.0",
  "title": "مكتبة yellowbox للغة APL",
- "description": "مكتبة yellowbox للغة APL. كلمات عربية للغة APL تلف حزمة yellowbox.",
+ "description": "أدوات مساعدة للتخزين والخدمات السحابية بأسماء عربية: المحاولات والحاويات.",
  "entry": "yellowbox_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
